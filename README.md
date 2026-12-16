@@ -10,12 +10,16 @@ Otwórz `index.html` w przeglądarce albo uruchom prosty serwer statyczny z kata
 
 Przyciski „Kup e-book” i „Kup teraz” prowadzą bezpośrednio do oferty Naffy. Zmień adres w odnośnikach w `index.html` tylko wtedy, gdy przeniesiesz produkt na inny adres.
 
+## Projekty informacji prawnych
+
+Pliki `regulamin.html` i `polityka-prywatnosci.html` są roboczymi szkicami z widocznymi polami do uzupełnienia. Nie publikuj ich jako finalnych dokumentów, dopóki nie wpiszesz prawdziwych danych, nie sprawdzisz ustawień Naffy i nie zweryfikujesz ich treści.
+
 ## Elementy do uzupełnienia przed sprzedażą
 
 - sprawdzenie zgodności ceny i warunków zakupu z aktualną ofertą w Naffy;
-- nazwa i dane sprzedawcy oraz kontakt;
-- sposób dostarczenia e-booka i ustawienia produktu cyfrowego w platformie;
-- regulamin, polityka prywatności i informacje o prawach konsumenta;
+- dane sprzedawcy, kontakt i sposób dostarczenia — pola oznaczone w stopce i projektach dokumentów;
+- potwierdzenie, że proces zakupu Naffy obsługuje zgodę i potwierdzenie wymagane przy natychmiastowym dostarczaniu treści cyfrowej;
+- uzupełnienie i weryfikacja projektów `regulamin.html` oraz `polityka-prywatnosci.html` przed publikacją;
 - konsultacja treści medycznych z wykwalifikowanym specjalistą.
 
 Pełny plik e-booka nie znajduje się w repozytorium ani w katalogu publicznym strony. Zawarto jedynie okładkę i wybrane ilustracje.
