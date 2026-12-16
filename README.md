@@ -12,7 +12,7 @@ Przyciski „Kup e-book” i „Kup teraz” prowadzą bezpośrednio do oferty N
 
 ## Elementy do uzupełnienia przed sprzedażą
 
-- cena produktu;
+- sprawdzenie zgodności ceny i warunków zakupu z aktualną ofertą w Naffy;
 - nazwa i dane sprzedawcy oraz kontakt;
 - sposób dostarczenia e-booka i ustawienia produktu cyfrowego w platformie;
 - regulamin, polityka prywatności i informacje o prawach konsumenta;
