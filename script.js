@@ -1,4 +1,4 @@
-const paymentLink = ""; // https://www.naffy.io/michal-loska/insulinoopornosc-w-15-min-v02
+const paymentLink = https://www.naffy.io/michal-loska/insulinoopornosc-w-15-min-v02
 
 document.documentElement.classList.add("js");
 
