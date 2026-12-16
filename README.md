@@ -6,9 +6,9 @@ Jednostronicowy, responsywny landing page przygotowany jako statyczny projekt do
 
 Otwórz `index.html` w przeglądarce albo uruchom prosty serwer statyczny z katalogu projektu, np. `python -m http.server 8000`.
 
-## Podłączenie płatności
+## Link do zakupu
 
-W pliku `script.js` uzupełnij `paymentLink` adresem koszyka z Naffy, Easycart lub wybranej platformy. Dopóki pole jest puste, przycisk informuje, że strona działa w trybie demonstracyjnym i nie uruchamia zakupu.
+Przyciski „Kup e-book” i „Kup teraz” prowadzą bezpośrednio do oferty Naffy. Zmień adres w odnośnikach w `index.html` tylko wtedy, gdy przeniesiesz produkt na inny adres.
 
 ## Elementy do uzupełnienia przed sprzedażą
 
