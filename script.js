@@ -1,4 +1,4 @@
-const paymentLink = ""; // Wklej tu link do koszyka Naffy, Easycart lub innej platformy.
+const paymentLink = ""; // https://www.naffy.io/michal-loska/insulinoopornosc-w-15-min-v02
 
 document.documentElement.classList.add("js");
 
